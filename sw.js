@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tayba-masjid-v2';
+const CACHE_NAME = 'tayba-masjid-v3';
 const FILES = [
   './',
   './index.html',
